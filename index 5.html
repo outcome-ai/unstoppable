@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>OUTCOME — Supplement • Peptide • Hormone Therapy Cheat Sheet</title>
+  <style>
+    :root{
+      --bg:#f6f8fb;
+      --card:#ffffff;
+      --text:#0f172a;
+      --muted:#475569;
+      --line:#e6ebf2;
+
+      --tint-blue:#e8f2ff;
+      --tint-purple:#f2e9ff;
+      --tint-red:#ffe9ee;
+      --tint-green:#e9fff3;
+      --tint-amber:#fff4e1;
+      --tint-slate:#eef2f7;
+
+      --shadow: 0 10px 26px rgba(15, 23, 42, 0.08);
+      --radius: 16px;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      color:var(--text);
+      background:linear-gradient(180deg, #f8fbff 0%, var(--bg) 55%, #f7fafc 100%);
+    }
+
+    .wrap{
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 18px 14px 26px;
+    }
+
+    .top{
+      display:flex;
+      gap:12px;
+      align-items:flex-start;
+      justify-content:space-between;
+      flex-wrap:wrap;
+      padding: 14px 14px 6px;
+    }
+
+    .brand{
+      display:flex;
+      flex-direction:column;
+      gap:6px;
+      min-width: 260px;
+    }
+
+    .brand h1{
+      margin:0;
+      font-size: 18px;
+      letter-spacing: .2px;
+      display:flex;
+      align-items:center;
+      gap:10px;
+    }
+    .brand h1 .pill{
+      font-size: 12px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: var(--tint-slate);
+      color: var(--muted);
+      border: 1px solid var(--line);
+      font-weight: 600;
+    }
+    .brand p{
+      margin:0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.35;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      padding: 10px 0 0;
+    }
+
+    @media (min-width: 860px){
+      .grid{
+        grid-template-columns: 1fr 1fr;
+      }
+      .span-2{ grid-column: span 2; }
+    }
+
+    .card{
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+    }
+
+    .card .head{
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--line);
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap: 10px;
+    }
+
+    .title{
+      margin:0;
+      font-size: 14px;
+      display:flex;
+      align-items:center;
+      gap: 8px;
+    }
+
+    .sub{
+      margin:0;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .body{
+      padding: 12px 14px 14px;
+    }
+
+    .tint-blue{ background: linear-gradient(180deg, var(--tint-blue), #ffffff 60%); }
+    .tint-purple{ background: linear-gradient(180deg, var(--tint-purple), #ffffff 60%); }
+    .tint-red{ background: linear-gradient(180deg, var(--tint-red), #ffffff 60%); }
+    .tint-green{ background: linear-gradient(180deg, var(--tint-green), #ffffff 60%); }
+    .tint-amber{ background: linear-gradient(180deg, var(--tint-amber), #ffffff 60%); }
+    .tint-slate{ background: linear-gradient(180deg, var(--tint-slate), #ffffff 60%); }
+
+    .item{
+      padding: 10px 10px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: rgba(255,255,255,.75);
+      margin-bottom: 10px;
+    }
+    .item:last-child{ margin-bottom: 0; }
+
+    .item h3{
+      margin:0 0 6px 0;
+      font-size: 13px;
+      display:flex;
+      align-items:center;
+      gap: 8px;
+    }
+
+    .bullets{
+      margin:0;
+      padding-left: 16px;
+      color: var(--text);
+      font-size: 13px;
+      line-height: 1.35;
+    }
+    .bullets li{ margin: 4px 0; }
+
+    .snap{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    @media (min-width: 520px){
+      .snap{ grid-template-columns: 1fr 1fr; }
+    }
+    .slot{
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 10px 10px;
+      background: rgba(255,255,255,.75);
+    }
+    .slot h4{
+      margin:0 0 6px 0;
+      font-size: 13px;
+      display:flex;
+      align-items:center;
+      gap: 8px;
+    }
+    .slot ul{
+      margin:0;
+      padding-left: 16px;
+      font-size: 13px;
+      line-height: 1.35;
+    }
+    .slot li{ margin: 4px 0; }
+
+    .rules{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    @media (min-width: 860px){
+      .rules{ grid-template-columns: 1fr 1fr; }
+    }
+    .rule{
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 10px 10px;
+      background: rgba(255,255,255,.75);
+      font-size: 13px;
+      line-height: 1.35;
+      display:flex;
+      gap: 10px;
+      align-items:flex-start;
+    }
+    .rule .dot{
+      width: 10px;
+      height: 10px;
+      border-radius: 999px;
+      background: #94a3b8;
+      margin-top: 5px;
+      flex: 0 0 auto;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+
+    <div class="top card tint-slate">
+      <div class="brand">
+        <h1>🧬 OUTCOME <span class="pill">One-Page Cheat Sheet</span></h1>
+        <p>Supplement • Peptide • Hormone Therapy Cheat Sheet</p>
+      </div>
+    </div>
+
+    <div class="grid">
+
+      <section class="card tint-blue">
+        <div class="head">
+          <div>
+            <h2 class="title">🧠 HORMONE THERAPY & MEDS</h2>
+            <p class="sub">Doses • Schedule • Timing • Notes</p>
+          </div>
+        </div>
+        <div class="body">
+          <div class="item">
+            <h3>💉 TRT</h3>
+            <ul class="bullets">
+              <li><strong>Dose:</strong> 100 mg / 0.5 mL</li>
+              <li><strong>Schedule:</strong> Every 4 days</li>
+              <li><strong>Timing:</strong> AM, subQ</li>
+              <li><strong>Notes:</strong> Keep injection days consistent; Hydration + electrolytes matter; Avoid stacking high-dose antioxidants immediately post-lift</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <h3>❤️ Tadalafil</h3>
+            <ul class="bullets">
+              <li><strong>Dose:</strong> 5 mg</li>
+              <li><strong>Schedule:</strong> Daily</li>
+              <li><strong>Timing:</strong> AM</li>
+              <li><strong>Notes:</strong> Improves blood flow, pumps, endothelial health; Pairs well with training days and nitric oxide signaling</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <h3>⚖️ Anastrozole</h3>
+            <ul class="bullets">
+              <li><strong>Dose:</strong> 1 mg</li>
+              <li><strong>Schedule:</strong> Every other Sunday</li>
+              <li><strong>Timing:</strong> Any</li>
+              <li><strong>Notes:</strong> Keep dose minimal and consistent; Do not adjust without labs</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="card tint-purple">
+        <div class="head">
+          <div>
+            <h2 class="title">🧪 PEPTIDES</h2>
+            <p class="sub">Vial • Dose • Schedule • Timing • Notes</p>
+          </div>
+        </div>
+        <div class="body">
+          <div class="item">
+            <h3>🧬 MOTS-C</h3>
+            <ul class="bullets">
+              <li><strong>Vial:</strong> 40 mg + 3 mL BAC</li>
+              <li><strong>Dose:</strong> 15 units (~2.0 mg)</li>
+              <li><strong>Schedule:</strong> 5 days/week</li>
+              <li><strong>Timing:</strong> AM / pre-training</li>
+              <li><strong>Notes:</strong> Mitochondrial & metabolic signaling; Pairs well with fasted movement or training; Avoid late evening dosing</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <h3>🔥 Retatrutide</h3>
+            <ul class="bullets">
+              <li><strong>Dose:</strong> 10 units</li>
+              <li><strong>Schedule:</strong> Every Monday</li>
+              <li><strong>Timing:</strong> Any (stay consistent)</li>
+              <li><strong>Notes:</strong> Appetite & metabolic regulation; Avoid large fatty meals immediately post-dose if GI sensitivity</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <h3>🌙 Tesamorelin</h3>
+            <ul class="bullets">
+              <li><strong>Dose:</strong> 22.5 units</li>
+              <li><strong>Schedule:</strong> Mon–Fri</li>
+              <li><strong>Timing:</strong> PM, fasted, pre-bed</li>
+              <li><strong>Notes:</strong> No food 2–3 hours prior; Avoid alcohol or late heavy carbs; Supports GH pulse & visceral fat reduction</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <h3>🔵 GHK-Cu</h3>
+            <ul class="bullets">
+              <li><strong>Vial:</strong> 50 mg + 3 mL BAC</li>
+              <li><strong>Dose:</strong> 9 units (~1.5 mg)</li>
+              <li><strong>Schedule:</strong> Daily</li>
+              <li><strong>Timing:</strong> AM or post-training</li>
+              <li><strong>Notes:</strong> Tissue repair, collagen, skin & recovery; Can be taken on non-training days in the AM</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="card tint-green span-2">
+        <div class="head">
+          <div>
+            <h2 class="title">💊 VITAMINS & SUPPLEMENTS</h2>
+            <p class="sub">Dose • Timing • Notes</p>
+          </div>
+        </div>
+        <div class="body">
+          <div class="item">
+            <h3>☀️ Vitamin D3</h3>
+            <ul class="bullets">
+              <li><strong>Dose:</strong> 2,000–5,000 IU</li>
+              <li><strong>Timing:</strong> AM or lunch</li>
+              <li><strong>With:</strong> Fat-containing meal</li>
+              <li><strong>Notes:</strong> Hormone support, immune health</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <h3>🦴 Vitamin K2 (MK-7)</h3>
+            <ul class="bullets">
+              <li><strong>Dose:</strong> 100–200 mcg</li>
+              <li><strong>Timing:</strong> With Vitamin D3</li>
+              <li><strong>With:</strong> Fat-containing meal</li>
+              <li><strong>Notes:</strong> Directs calcium away from arteries (non-negotiable with D3)</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <h3>🛡️ Vitamin E</h3>
+            <ul class="bullets">
+              <li><strong>Dose:</strong> 200 IU</li>
+              <li><strong>Timing:</strong> Lunch or dinner</li>
+              <li><strong>With:</strong> Fat-containing meal</li>
+              <li><strong>Notes:</strong> Lipid & cardiovascular antioxidant; Avoid chronic doses &gt;400 IU; Do not take immediately post-workout</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <h3>🧂 Magnesium (Glycinate or Threonate)</h3>
+            <ul class="bullets">
+              <li><strong>Dose:</strong> 300–400 mg</li>
+              <li><strong>Timing:</strong> Night (30–60 min pre-bed)</li>
+              <li><strong>Notes:</strong> Sleep, nervous system recovery, testosterone signaling</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <h3>⚙️ Zinc</h3>
+            <ul class="bullets">
+              <li><strong>Dose:</strong> 15–30 mg</li>
+              <li><strong>Timing:</strong> Evening</li>
+              <li><strong>With:</strong> Light food if needed</li>
+              <li><strong>Notes:</strong> Hormone & immune support; Do not stack long-term with high-dose zinc (&gt;40 mg)</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <h3>💪 Creatine Monohydrate</h3>
+            <ul class="bullets">
+              <li><strong>Dose:</strong> 5 g</li>
+              <li><strong>Timing:</strong> Daily</li>
+              <li><strong>When:</strong> Training days: Post-workout; Rest days: Any time</li>
+              <li><strong>Notes:</strong> Strength, performance, cellular hydration</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <h3>🌿 Olive Leaf Extract</h3>
+            <ul class="bullets">
+              <li><strong>Dose:</strong> 500–1,000 mg</li>
+              <li><strong>Timing:</strong> AM or early afternoon</li>
+              <li><strong>Schedule:</strong> Optional cycling (5 on / 2 off)</li>
+              <li><strong>Notes:</strong> Polyphenols (oleuropein); Cardiovascular, metabolic & immune support; Avoid late evening dosing</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <h3>⚡ Electrolytes</h3>
+            <ul class="bullets">
+              <li><strong>Dose:</strong> Per label (focus on sodium, potassium, magnesium)</li>
+              <li><strong>Timing:</strong> AM + training</li>
+              <li><strong>Notes:</strong> Especially important with peptides, TRT & training; Use daily, not just when thirsty</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <h3>🐟 Omega-3 (Fish Oil)</h3>
+            <ul class="bullets">
+              <li><strong>Dose:</strong> 2–3 g combined EPA/DHA</li>
+              <li><strong>Timing:</strong> With meals</li>
+              <li><strong>Notes:</strong> Anti-inflammatory; Cardiovascular & lipid support; Vitamin E helps protect fats from oxidation</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="card tint-amber span-2">
+        <div class="head">
+          <div>
+            <h2 class="title">⏱️ DAILY TIMING SNAPSHOT</h2>
+            <p class="sub">Quick execution view</p>
+          </div>
+        </div>
+        <div class="body">
+          <div class="snap">
+            <div class="slot">
+              <h4>Morning</h4>
+              <ul>
+                <li>TRT (if injection day)</li>
+                <li>Tadalafil</li>
+                <li>MOTS-C</li>
+                <li>GHK-Cu (optional if training later)</li>
+                <li>Vitamin D3 + K2</li>
+                <li>Electrolytes</li>
+              </ul>
+            </div>
+
+            <div class="slot">
+              <h4>Pre / Post Training</h4>
+              <ul>
+                <li>MOTS-C (pre)</li>
+                <li>Creatine (post)</li>
+                <li>GHK-Cu (post, if training)</li>
+              </ul>
+            </div>
+
+            <div class="slot">
+              <h4>Midday / Lunch</h4>
+              <ul>
+                <li>Vitamin E</li>
+                <li>Omega-3</li>
+                <li>Olive Leaf Extract</li>
+              </ul>
+            </div>
+
+            <div class="slot">
+              <h4>Evening</h4>
+              <ul>
+                <li>Zinc</li>
+                <li>Omega-3 (if splitting dose)</li>
+              </ul>
+            </div>
+
+            <div class="slot">
+              <h4>Night (Pre-Bed, Fasted)</h4>
+              <ul>
+                <li>Magnesium</li>
+                <li>Tesamorelin</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card tint-slate span-2">
+        <div class="head">
+          <div>
+            <h2 class="title">🔒 CORE RULES</h2>
+            <p class="sub">Read once, follow forever</p>
+          </div>
+        </div>
+        <div class="body">
+          <div class="rules">
+            <div class="rule"><span class="dot"></span><span>Fat-soluble vitamins (D3, K2, E, Omega-3) → always with food</span></div>
+            <div class="rule"><span class="dot"></span><span>Magnesium → always at night</span></div>
+            <div class="rule"><span class="dot"></span><span>Tesamorelin → always fasted</span></div>
+            <div class="rule"><span class="dot"></span><span>Consistency beats optimization</span></div>
+            <div class="rule"><span class="dot"></span><span>Don’t chase more — execute better</span></div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+</body>
+</html>
